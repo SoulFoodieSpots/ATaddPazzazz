@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A Tad of Pizzazz - Custom gift baskets, diaper cakes, and creative gifts in East Providence, RI. Handcrafted with love for baby showers, celebrations, and special occasions.">
+    <meta name="keywords" content="diaper cakes, gift baskets, baby shower gifts, East Providence gifts, Rhode Island custom gifts, creative gifts, handmade gifts, celebration gifts">
+    <meta name="author" content="A Tad of Pizzazz">
+    <meta property="og:title" content="A Tad of Pizzazz | Handcrafted Gifts & Diaper Cakes in East Providence, RI">
+    <meta property="og:description" content="Specializing in unique, handcrafted gifts including diaper cakes and custom gift baskets for all your special occasions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://projects.creativecreation.io/pizzazz/">
+    
+    <title>A Tad of Pizzazz | Handcrafted Gifts & Diaper Cakes | East Providence, RI</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f9f9f9;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+        
+        nav {
+            background: #fff;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 0 1rem;
+        }
+        
+        nav a {
+            color: #c44569;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #ff6b9d;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+        
+        .hero {
+            background: white;
+            padding: 3rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        
+        .hero h2 {
+            color: #c44569;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .blog-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .blog-card-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+        
+        .blog-card-content {
+            padding: 1.5rem;
+        }
+        
+        .blog-card h3 {
+            color: #c44569;
+            margin-bottom: 0.5rem;
+            font-size: 1.4rem;
+        }
+        
+        .blog-meta {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .blog-card p {
+            color: #555;
+            margin-bottom: 1rem;
+        }
+        
+        .read-more {
+            display: inline-block;
+            color: #c44569;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        
+        .read-more:hover {
+            color: #ff6b9d;
+        }
+        
+        .contact-section {
+            background: white;
+            padding: 3rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+        }
+        
+        .contact-section h2 {
+            color: #c44569;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-size: 2rem;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .contact-card {
+            text-align: center;
+            padding: 1.5rem;
+            background: #f9f9f9;
+            border-radius: 8px;
+        }
+        
+        .contact-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-card h3 {
+            color: #c44569;
+            margin-bottom: 0.5rem;
+        }
+        
+        .hours-table {
+            width: 100%;
+            margin-top: 1rem;
+        }
+        
+        .hours-table td {
+            padding: 0.5rem;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .hours-table td:first-child {
+            font-weight: 600;
+            color: #c44569;
+        }
+        
+        footer {
+            background: #2d3436;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+        }
+        
+        .schema-org {
+            display: none;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.5rem;
+            }
+            
+            nav ul {
+                gap: 1rem;
+            }
+        }
+    </style>
+    
+    <!-- Schema.org structured data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "A Tad of Pizzazz",
+      "image": "https://projects.creativecreation.io/pizzazz/images/logo.png",
+      "@id": "https://projects.creativecreation.io/pizzazz/",
+      "url": "https://projects.creativecreation.io/pizzazz/",
+      "telephone": "",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "",
+        "addressLocality": "East Providence",
+        "addressRegion": "RI",
+        "postalCode": "",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday"],
+          "opens": "By Appointment",
+          "closes": "By Appointment"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "11:00",
+          "closes": "14:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.atadofpizzazz.com/"
+      ]
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>🎀 A Tad of Pizzazz 🎀</h1>
+        <p>Handcrafted Gifts with Love | East Providence, Rhode Island</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section class="hero" id="home">
+            <h2>Welcome to Our Gift Creation Blog</h2>
+            <p>Discover creative gift ideas, DIY tutorials, and inspiration for making every occasion special. From baby showers to birthdays, we share our passion for handcrafted gifts that bring joy to your celebrations.</p>
+        </section>
+        
+        <section id="blog">
+            <h2 style="text-align: center; color: #c44569; margin-bottom: 2rem; font-size: 2rem;">Latest Blog Posts</h2>
+            
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-card-image">🎂</div>
+                    <div class="blog-card-content">
+                        <h3>The Ultimate Guide to Creating Stunning Diaper Cakes</h3>
+                        <p class="blog-meta">November 8, 2025 | Gift Ideas</p>
+                        <p>Diaper cakes have become the centerpiece of modern baby showers. Learn the techniques, materials, and creative designs that will make your diaper cake the talk of the party. We cover everything from basic construction to advanced decoration techniques.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-card-image">🎁</div>
+                    <div class="blog-card-content">
+                        <h3>5 Creative Baby Shower Gift Ideas That Stand Out</h3>
+                        <p class="blog-meta">November 5, 2025 | Baby Showers</p>
+                        <p>Move beyond traditional gift baskets with these innovative ideas. Discover how personalized, handcrafted gifts create lasting memories for new parents while being both practical and beautiful.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-card-image">🌸</div>
+                    <div class="blog-card-content">
+                        <h3>Seasonal Gift Basket Ideas for Every Occasion</h3>
+                        <p class="blog-meta">November 1, 2025 | Seasonal</p>
+                        <p>From spring celebrations to winter holidays, learn how to curate the perfect gift basket for any season. We share our favorite themes, products, and presentation tips that elevate your gift-giving game.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-card-image">💝</div>
+                    <div class="blog-card-content">
+                        <h3>The Art of Personalization: Making Gifts Memorable</h3>
+                        <p class="blog-meta">October 28, 2025 | Customization</p>
+                        <p>Personalized gifts show extra thought and care. Explore various personalization techniques including custom tags, monogramming, color coordination, and theme-based designs that reflect the recipient's personality.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-card-image">🎨</div>
+                    <div class="blog-card-content">
+                        <h3>DIY Gift Wrapping Techniques from a Pro</h3>
+                        <p class="blog-meta">October 25, 2025 | Tutorials</p>
+                        <p>Presentation matters! Master the art of gift wrapping with our step-by-step tutorials. Learn professional techniques for ribbons, bows, and decorative elements that make your gifts Instagram-worthy.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-card-image">👶</div>
+                    <div class="blog-card-content">
+                        <h3>Essential Items for New Parents: A Gift Guide</h3>
+                        <p class="blog-meta">October 20, 2025 | New Parents</p>
+                        <p>Not sure what to include in your baby gift? We've compiled a comprehensive list of must-have items that new parents actually need and appreciate, from practical essentials to thoughtful extras.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        
+        <section class="contact-section" id="contact">
+            <h2>Visit Us or Get in Touch</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Location</h3>
+                    <p>East Providence, Rhode Island<br>Serving the Greater Providence Area</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email Us</h3>
+                    <p>Contact us for custom orders<br>and special requests</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Hours</h3>
+                    <table class="hours-table">
+                        <tr>
+                            <td>Monday:</td>
+                            <td>By Appointment Only</td>
+                        </tr>
+                        <tr>
+                            <td>Tuesday:</td>
+                            <td>By Appointment Only</td>
+                        </tr>
+                        <tr>
+                            <td>Wed-Sat:</td>
+                            <td>10:00 AM - 5:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday:</td>
+                            <td>11:00 AM - 2:00 PM</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+        
+        <section id="services" style="background: white; padding: 3rem 2rem; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+            <h2 style="color: #c44569; margin-bottom: 2rem; text-align: center; font-size: 2rem;">Our Services</h2>
+            <div class="blog-grid">
+                <div style="text-align: center; padding: 1.5rem;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🎀</div>
+                    <h3 style="color: #c44569; margin-bottom: 1rem;">Diaper Cakes</h3>
+                    <p>Custom-designed diaper cakes that look good enough to eat! Perfect centerpieces for baby showers.</p>
+                </div>
+                <div style="text-align: center; padding: 1.5rem;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🧺</div>
+                    <h3 style="color: #c44569; margin-bottom: 1rem;">Gift Baskets</h3>
+                    <p>Curated gift baskets for any occasion, customized to your needs and the recipient's preferences.</p>
+                </div>
+                <div style="text-align: center; padding: 1.5rem;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">✨</div>
+                    <h3 style="color: #c44569; margin-bottom: 1rem;">Custom Creations</h3>
+                    <p>Have a unique vision? We'll work with you to create a one-of-a-kind gift for your special event.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 A Tad of Pizzazz, LLC | East Providence, Rhode Island</p>
+        <p>Handcrafted with ❤️ for your special occasions</p>
+    </footer>
+</body>
+</html>
